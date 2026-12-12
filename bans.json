@@ -1,5 +1,20 @@
 [
   {
+    "name": "Saturne1708",
+    "id": "usr_04f12543-502b-4e80-95a5-50e61ec2a00d",
+    "date": "12/12/2026",
+    "reason": "Aucune raison précisée",
+    "avatar": "https://api.vrchat.cloud/api/1/image/file_2f741175-8a32-44f6-a266-eed18f61c4a9/1/256",
+    "profile": "https://vrchat.com/home/user/usr_04f12543-502b-4e80-95a5-50e61ec2a00d",
+    "moderator": "root",
+    "memberSince": "2023-07-19",
+    "stats": {
+      "kick": 0,
+      "warn": 0,
+      "ban": 1
+    }
+  },
+  {
     "name": "Tiago030916 a204",
     "id": "usr_e196b2df-690f-427e-9610-638febbda204",
     "date": "12/12/2026",
