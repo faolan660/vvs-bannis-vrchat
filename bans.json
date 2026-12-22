@@ -1,5 +1,20 @@
 [
   {
+    "name": "Varyn960eth 1d00",
+    "id": "usr_d3546a6c-b2c1-4abb-bb0a-fb3718441d00",
+    "date": "22/12/2026",
+    "reason": "bot",
+    "avatar": "https://api.vrchat.cloud/api/1/image/file_26455fb6-6e78-46be-9bf0-b65de53a3bbd/1/256",
+    "profile": "https://vrchat.com/home/user/usr_d3546a6c-b2c1-4abb-bb0a-fb3718441d00",
+    "moderator": "root",
+    "memberSince": "2026-12-21",
+    "stats": {
+      "kick": 0,
+      "warn": 0,
+      "ban": 1
+    }
+  },
+  {
     "name": "Saturne1708",
     "id": "usr_04f12543-502b-4e80-95a5-50e61ec2a00d",
     "date": "12/12/2026",
