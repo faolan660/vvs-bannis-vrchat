@@ -1,12 +1,27 @@
 [
   {
+    "name": "Ashrylr362ynlais 0a85",
+    "id": "usr_a96bd97c-b62f-4435-937f-1d342c6d0a85",
+    "date": "22/12/2026",
+    "reason": "bot",
+    "avatar": "https://api.vrchat.cloud/api/1/image/file_235165dd-15d5-4f50-916f-8d2d65cc50a5/5/256",
+    "profile": "https://vrchat.com/home/user/usr_a96bd97c-b62f-4435-937f-1d342c6d0a85",
+    "moderator": "root",
+    "memberSince": "2026-12-21",
+    "stats": {
+      "kick": 0,
+      "warn": 0,
+      "ban": 1
+    }
+  },
+  {
     "name": "Myvorloryrsh477 fd4e",
     "id": "usr_c5a9d607-39fa-4ba9-a9d2-37b94816fd4e",
     "date": "22/12/2026",
     "reason": "bot",
     "avatar": "https://api.vrchat.cloud/api/1/image/file_c929249e-b04c-4bd4-b49c-97a5062c2b6b/1/256",
     "profile": "https://vrchat.com/home/user/usr_c5a9d607-39fa-4ba9-a9d2-37b94816fd4e",
-    "moderator": "root",
+    "moderator": "Ω〘faolan〙Ω",
     "memberSince": "2026-12-21",
     "stats": {
       "kick": 0,
