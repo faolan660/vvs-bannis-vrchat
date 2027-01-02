@@ -49,7 +49,7 @@
     "id": "usr_04f12543-502b-4e80-95a5-50e61ec2a00d",
     "date": "12/12/2026",
     "reason": "Aucune raison précisée",
-    "avatar": "https://api.vrchat.cloud/api/1/image/file_b3dfc61f-cdca-4cd4-a4bd-3d9b6621ddf6/1/256",
+    "avatar": "https://api.vrchat.cloud/api/1/image/file_0155f2cc-4861-415b-9cf0-550263abb161/1/256",
     "profile": "https://vrchat.com/home/user/usr_04f12543-502b-4e80-95a5-50e61ec2a00d",
     "moderator": "root",
     "memberSince": "2023-07-19",
@@ -64,9 +64,9 @@
     "id": "usr_e196b2df-690f-427e-9610-638febbda204",
     "date": "12/12/2026",
     "reason": "10ans",
-    "avatar": "https://api.vrchat.cloud/api/1/image/file_0de43024-8830-412f-9e4f-af065e34c463/1/256",
+    "avatar": "https://api.vrchat.cloud/api/1/image/file_c4d39b04-0bd0-48b4-92ee-c24e29aa0de5/1/256",
     "profile": "https://vrchat.com/home/user/usr_e196b2df-690f-427e-9610-638febbda204",
-    "moderator": "Liste officielle VRChat",
+    "moderator": "Non connu",
     "memberSince": "2025-09-18",
     "stats": {
       "kick": 0,
@@ -81,7 +81,7 @@
     "reason": "Aucune raison précisée",
     "avatar": "https://api.vrchat.cloud/api/1/image/file_6d974b61-74d4-47a7-a2d6-ad719aa14b8a/1/256",
     "profile": "https://vrchat.com/home/user/usr_85adce29-fe17-4243-92de-f7147a5d8f2e",
-    "moderator": "Liste officielle VRChat",
+    "moderator": "Non connu",
     "memberSince": "2024-03-05",
     "stats": {
       "kick": 0,
@@ -96,7 +96,7 @@
     "reason": "Aucune raison précisée",
     "avatar": "https://api.vrchat.cloud/api/1/image/file_455752d0-4880-48bc-827a-232bdcd45c30/1/256",
     "profile": "https://vrchat.com/home/user/usr_8c97ddb9-5fe9-4dbb-ba6a-5ca477c0d0ad",
-    "moderator": "Liste officielle VRChat",
+    "moderator": "Non connu",
     "memberSince": "2025-09-24",
     "stats": {
       "kick": 0,
@@ -111,7 +111,7 @@
     "reason": "Aucune raison précisée",
     "avatar": "https://api.vrchat.cloud/api/1/image/file_59c60019-5fbd-4cd3-a709-2df2038fe0c8/1/256",
     "profile": "https://vrchat.com/home/user/usr_e93b3204-1628-499e-a1f2-348b76e5f613",
-    "moderator": "Liste officielle VRChat",
+    "moderator": "Non connu",
     "memberSince": "2025-10-31",
     "stats": {
       "kick": 0,
@@ -126,7 +126,7 @@
     "reason": "Aucune raison précisée",
     "avatar": "https://api.vrchat.cloud/api/1/image/file_a2b95385-d7d2-4a64-9046-cf60854cf927/1/256",
     "profile": "https://vrchat.com/home/user/usr_b8a93c16-6d1e-474c-8d94-554f4b6fc2f5",
-    "moderator": "Liste officielle VRChat",
+    "moderator": "Non connu",
     "memberSince": "2025-10-14",
     "stats": {
       "kick": 0,
@@ -141,7 +141,7 @@
     "reason": "Aucune raison précisée",
     "avatar": "https://api.vrchat.cloud/api/1/image/file_c8f95514-79ed-4d83-a6b6-0cce54fec34c/1/256",
     "profile": "https://vrchat.com/home/user/usr_dba4f4d8-7bb8-41ca-8a9a-a10ff363b810",
-    "moderator": "Liste officielle VRChat",
+    "moderator": "Non connu",
     "memberSince": "2024-02-25",
     "stats": {
       "kick": 0,
@@ -184,14 +184,14 @@
     "id": "usr_cdf6580e-9f9a-4820-a62e-1505cb9e2f1e",
     "date": "10/10/2026",
     "reason": "User ropusky736 was preemptively banned by Ω〘faolan〙Ω.",
-    "avatar": "https://api.vrchat.cloud/api/1/image/file_f57ba84e-5867-42cc-8805-a2d8bf2ade38/1/256",
+    "avatar": "https://api.vrchat.cloud/api/1/image/file_e158ad6b-eafa-41bb-8a59-7cddf6c1602c/2/256",
     "profile": "https://vrchat.com/home/user/usr_cdf6580e-9f9a-4820-a62e-1505cb9e2f1e",
     "moderator": "Ω〘faolan〙Ω",
     "memberSince": "2025-10-26",
     "stats": {
       "kick": 0,
       "warn": 0,
-      "ban": 2
+      "ban": 1
     }
   },
   {
@@ -206,7 +206,7 @@
     "stats": {
       "kick": 0,
       "warn": 0,
-      "ban": 2
+      "ban": 1
     }
   },
   {
@@ -221,7 +221,7 @@
     "stats": {
       "kick": 0,
       "warn": 0,
-      "ban": 2
+      "ban": 1
     }
   },
   {
@@ -499,7 +499,7 @@
     "id": "usr_9a80fb35-2405-4c06-bcc4-3b63976ce72e",
     "date": "19/08/2026",
     "reason": "anti furs",
-    "avatar": "https://api.vrchat.cloud/api/1/image/file_c165e6a2-281c-4ea3-8afd-f16d34980925/1/256",
+    "avatar": "https://api.vrchat.cloud/api/1/image/file_e8c911b3-d6f2-413e-9260-57d295c19eac/4/256",
     "profile": "https://vrchat.com/home/user/usr_9a80fb35-2405-4c06-bcc4-3b63976ce72e",
     "moderator": "Ω〘faolan〙Ω",
     "memberSince": "2025-04-22",
